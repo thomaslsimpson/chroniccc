@@ -18,8 +18,8 @@ ssh www2
 su - tsimpson
 cd github/chroniccc
 git pull
-sudo cp -R www/index.html /var/www/sites/chroniccc/dev/
-sudo chown caddy:webedit /var/www/sites/chroniccc/dev/index.html 
+sudo cp -R www/* /var/www/sites/chroniccc/dev/
+sudo chown -R caddy:webedit /var/www/sites/chroniccc/dev
 sudo systemctl reload caddy
 
 ## Production
@@ -30,8 +30,8 @@ ssh www2
 su - tsimpson
 cd github/chroniccc
 git pull
-sudo cp -R www/index.html /var/www/sites/chroniccc/www/
-sudo chown caddy:webedit /var/www/sites/chroniccc/www/index.html 
+sudo cp -R www/* /var/www/sites/chroniccc/www/
+sudo chown -R caddy:webedit /var/www/sites/chroniccc/www
 sudo systemctl reload caddy
 
 
