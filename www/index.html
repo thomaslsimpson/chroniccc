@@ -1,3 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#002902">
+  <meta name="description" content="Chronic Cannabis Company is a family-owned medical cannabis cultivator in Jayess, Mississippi.">
+  <title>Chronic Cannabis Company | Jayess, Mississippi</title>
+  <link rel="icon" href="assets/Chronic_Cannabis_Company_Print_Art.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
 <body>
-Testing CCC
+  <section class="age-screen" id="age-screen" aria-labelledby="age-title">
+    <div class="age-card">
+      <img class="age-logo" src="assets/Chronic_Cannabis_Company_Print_Art.svg" alt="Chronic Cannabis Company" width="210" height="210">
+      <p class="eyebrow">Jayess, Mississippi</p>
+      <h1 id="age-title">Welcome to Chronic Cannabis Company.</h1>
+      <p class="age-intro">Please confirm your age to view this site.</p>
+      <button class="button button-primary" id="age-confirm" type="button">I am 21 or older <span aria-hidden="true">↗</span></button>
+      <button class="button button-text" id="age-decline" type="button">I am under 21</button>
+      <p class="age-note" id="age-note" role="status" hidden>This site is intended for visitors age 21 and older.</p>
+    </div>
+    <p class="age-footer">Medical cannabis cultivation · Mississippi</p>
+  </section>
+
+  <div id="site" hidden>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Chronic Cannabis Company, back to top">
+        <img src="assets/Chronic_Cannabis_Company_Print_Art.svg" alt="" width="60" height="60">
+        <span>Chronic<br>Cannabis Company</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#commitment">Our commitment</a>
+        <a href="#products">Products</a>
+        <a href="#learn">Learn</a>
+      </nav>
+    </header>
+
+    <main id="top" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Family-owned · Jayess, Mississippi</p>
+          <h1 id="hero-title">Care in every <em>detail.</em></h1>
+          <p>Chronic Cannabis Company is a small medical cannabis cultivator focused on consistency, careful handling, and the character of the flower we grow.</p>
+          <a class="button button-primary" href="#commitment">Get to know us <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-mark" aria-hidden="true">
+          <img src="assets/Chronic_Cannabis_Company_Print_Art.svg" alt="" width="460" height="460">
+        </div>
+        <div class="hero-bottom"><span>Grown in Mississippi</span><span>01 / 03</span></div>
+      </section>
+
+      <section class="section commitment" id="commitment" aria-labelledby="commitment-title">
+        <div class="section-label"><span class="label-line"></span> 01 / Our commitment</div>
+        <div class="section-content">
+          <h2 id="commitment-title">A considered approach to cultivation.</h2>
+          <p>We pay close attention to the work that happens between growing and packaging. From selecting flower to handling each bag, our aim is consistency in the products we put our name on.</p>
+          <div class="commitment-points">
+            <div><strong>Small &amp; family-owned</strong><span>Rooted in Jayess, Mississippi.</span></div>
+            <div><strong>Handled with care</strong><span>Thoughtful selection and hand packaging.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section products" id="products" aria-labelledby="products-title">
+        <div class="section-label"><span class="label-line"></span> 02 / Our products</div>
+        <div class="section-content">
+          <div class="section-heading-row">
+            <h2 id="products-title">Flower, thoughtfully packaged.</h2>
+            <p>Our flower is selected and packaged by hand, with attention to preserving its natural character.</p>
+          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <span class="product-number">01</span>
+              <div><p class="product-type">Medical cannabis flower</p><h3>3.5g bags</h3><p>Individual buds selected and packaged by hand.</p></div>
+            </article>
+            <article class="product-card">
+              <span class="product-number">02</span>
+              <div><p class="product-type">Medical cannabis flower</p><h3>7g bags</h3><p>Carefully handled and packaged by hand.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section learn" id="learn" aria-labelledby="learn-title">
+        <div class="section-label"><span class="label-line"></span> 03 / Learn</div>
+        <div class="section-content learn-content">
+          <div><h2 id="learn-title">Learn about Mississippi’s medical cannabis program.</h2><p>For program details and patient information, start with the Mississippi State Department of Health.</p></div>
+          <a class="resource-link" href="https://www.msdh.ms.gov/programs-services/medical-cannabis" target="_blank" rel="noopener noreferrer">Visit MSDH resources <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand"><img src="assets/Chronic_Cannabis_Company_Print_Art.svg" alt="" width="82" height="82"><span>Chronic Cannabis Company</span></div>
+      <p>Jayess, Mississippi<br>Medical cannabis cultivation</p>
+      <small>© <span id="year"></span> Chronic Cannabis Company</small>
+    </footer>
+  </div>
 </body>
+</html>
