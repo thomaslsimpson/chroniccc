@@ -1,5 +1,12 @@
 # Chronic Cannabis Company Web Site
 
+## Repo
+
+The web site is stored as static files in the "www" folder here. 
+
+
+## Web Site Description
+
 The Chronic Cannabis Company is a farm/cultivator for medical cannabis in Mississippi.
 
 The Chronic Cannabis Company brand is about quality. Chronic Cannabis Company is a small, family owned cultivator
